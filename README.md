@@ -31,7 +31,7 @@ many servers.
 > section 10. Run an audit first, and pilot on one non-production server. If it breaks, the
 > backups this script takes are your only safety net.
 >
-> Tested so far on 2 × VBR 12, 2 × VBR 13 and 1 × VB365 8.6 servers, in production after
+> Tested so far on 16 × VBR 12, 2 × VBR 13 and 2 × VB365 8.6 servers, in production after
 > testing. All issues found so far are fixed, but other bugs may still exist.
 
 ## Try it
